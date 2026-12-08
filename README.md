@@ -14,10 +14,6 @@ shows messages and opens the browser. Visitors and the store's active theme are 
 
 ## Install
 
-> **Not published yet.** The package `@orisell/cli` is not on npm yet, and the command line is not yet
-> switched on at `admin.orisell.com`. The command below will work once both are done. Until then, build
-> themes as described in the [theme developer documentation](https://github.com/Orisell-Labs/theme-docs).
-
 ```bash
 npm install -g @orisell/cli
 ```
@@ -143,6 +139,7 @@ No usage data is collected. See [SECURITY.md](SECURITY.md).
 
 | Message | What to do |
 |---|---|
+| The theme command line is switched off on this server | The server does not offer the tool at the moment. Try again later. Meanwhile you can import a ZIP in the developer portal |
 | You are not signed in | `orisell login` |
 | Your sign-in is no longer valid | It expired or was removed (a password change also removes it). `orisell login` |
 | Not one of your test stores | `orisell store list`. Live stores cannot be used |
