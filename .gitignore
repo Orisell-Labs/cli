@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.test-build/
+*.tgz
+*.log
+.env
+.env.*
+.orisell.json
+.DS_Store
+Thumbs.db
